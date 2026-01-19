@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Cardápio Digital</title>
+</head>
+<body>
+
+  <header>
+    <h1>Cardápio</h1>
+    <p>Escolha seu pedido</p>
+    <button id="abrirCarrinho" onclick="toggleCarrinho()">🛒
+    <span id="contadorCarrinho">0</span>
+    </button>
+  </header>
+
+  <div class="container">
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Açaí 200ml</h3>
+      <p>Até 2 adicionais</p>
+      <div class="price">R$ 8,00</div>
+
+      <div class="detalhes">
+      <h4>Adicionais</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Cookies"> Creme de Cookies</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Avelã"> Creme de Avelã</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="M&Ms"> M&Ms</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Jujuba"> Jujuba</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Cereja"> Cereja</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Amendoim"> Amendoim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Granola"> Granola</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Paçoca"> Paçoca</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Banana"> Banana</label>
+      </div>
+
+      <h4>Precisa de:</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Colher"> Colher?</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Canudo"> Canudo?</label>
+    </div>
+
+    
+      <h4>Leite Condensado?</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Sim"> Sim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Não"> Não</label>
+      </div>
+
+      <button onclick="adicionarItem('Açaí 200ml', 8, this); fecharCard(this)">Adicionar ao carrinho</button>
+    </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Açaí 300ml</h3>
+      <p>Até 3 adicionais</p>
+      <div class="price">R$ 12,00</div>
+
+      <div class="detalhes">
+      <h4>Adicionais</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Cookies"> Creme de Cookies</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Avelã"> Creme de Avelã</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="M&Ms"> M&Ms</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Jujuba"> Jujuba</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Cereja"> Cereja</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Amendoim"> Amendoim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Granola"> Granola</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Paçoca"> Paçoca</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Banana"> Banana</label>
+      </div>
+
+      <h4>Precisa de:</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Colher"> Colher?</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Canudo"> Canudo?</label>
+    </div>
+
+    
+      <h4>Leite Condensado?</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Sim"> Sim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Não"> Não</label>
+      </div>
+
+      <button onclick="adicionarItem('Açaí 300ml', 12, this); fecharCard(this)">Adicionar ao carrinho</button>
+    </div>
+    </div>
+        <div class="card" onclick="toggleCard(this)">
+      <h3>Açaí 400ml</h3>
+      <p>Até 4 adicionais</p>
+      <div class="price">R$ 15,00</div>
+
+      <div class="detalhes">
+      <h4>Adicionais</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Cookies"> Creme de Cookies</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Creme de Avelã"> Creme de Avelã</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="M&Ms"> M&Ms</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Jujuba"> Jujuba</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Cereja"> Cereja</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Amendoim"> Amendoim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Granola"> Granola</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Paçoca"> Paçoca</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" class="adicional" value="Banana"> Banana</label>
+      </div>
+
+      <h4>Precisa de:</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Colher"> Colher?</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Canudo"> Canudo?</label>
+    </div>
+
+    
+      <h4>Leite Condensado?</h4>
+      <div class="lista-check">
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Sim"> Sim</label>
+        <label onclick="event.stopPropagation()"><input type="checkbox" value="Não"> Não</label>
+      </div>
+
+      <button onclick="adicionarItem('Açaí 400ml', 15, this); fecharCard(this)">Adicionar ao carrinho</button>
+    </div>
+    </div>
+
+      <div class="card">
+      <h3>Batida simples 300ml</h3>
+      <p>Acaí, Leite condensado e Leite em pó</p>
+      <div class="price">R$ 12,00</div>
+      <button onclick="adicionarItem('Batida simples 300ml', 12)">Adicionar</button>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+    <span id="total">Total: R$ 0,00</span>
+    <button onclick="finalizarPedido()">Finalizar Pedido</button>
+  </footer>
+
+    <aside id="carrinho" class="carrinho">
+    <h2>Carrinho</h2>
+    <ul id="listaCarrinho"></ul>
+    </aside>
+    <div id="finalizacao" class="finalizacao" onclick="fecharModal(event)">
+  <div class="box-final">
+    <h2>Finalizar Pedido</h2>
+
+    <input type="text" id="nomeCliente" placeholder="Seu nome">
+    <input type="tel" id="telefoneCliente" placeholder="Telefone / WhatsApp">
+    <input type="text" id="rua" placeholder="Rua e número">
+    <input type="text" id="bairro" placeholder="Bairro">
+    <textarea id="obsEntrega" placeholder="Referência, complemento..."></textarea>
+
+    <button onclick="enviarPedido()">Enviar Pedido</button>
+  </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
